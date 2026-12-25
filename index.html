@@ -654,6 +654,11 @@
   .trend-bar-label { font-size:8px; color:var(--gray); margin-top:3px; font-weight:700; }
   .trend-caption { font-size:10px; color:var(--gray); text-align:center; margin-bottom:16px; }
 </style>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#43aa8b">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
 </head>
 <body>
 
@@ -3214,5 +3219,6 @@ function shakeCard() {
 init();
 
 </script>
+  <script>if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) { window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); }); }</script>
 </body>
 </html>
